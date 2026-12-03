@@ -1,0 +1,957 @@
+.text-end {
+  text-align: left !important;
+}
+
+.text-start {
+  text-align: center !important;
+}
+
+.default-btn i {
+  margin-right: 8px;
+  margin-left: 0;
+}
+
+.topbar-list li {
+  margin-left: 25px;
+  margin-right: 0;
+  padding-right: 22px;
+  padding-left: 0;
+}
+.topbar-list li:last-child {
+  margin-left: 0;
+}
+.topbar-list li a i {
+  right: 0;
+  left: auto;
+}
+.topbar-list li::before {
+  left: -15px;
+  right: auto;
+}
+
+.topbar-action li {
+  margin-left: 25px;
+  margin-right: 0;
+  padding-right: 22px;
+  padding-left: 0;
+}
+.topbar-action li:last-child {
+  margin-left: 0;
+}
+.topbar-action li a i {
+  right: 0;
+  left: auto;
+}
+.topbar-action li::before {
+  left: -15px;
+  right: auto;
+}
+.topbar-action li.language-option .dropdown-menu[style] {
+  left: 0 !important;
+  right: auto !important;
+}
+.topbar-action li.language-option .language-dropdown-menu .dropdown-item img {
+  margin-left: 10px;
+  margin-right: 0;
+}
+
+.main-navbar .navbar ul {
+  padding-right: 0;
+}
+.main-navbar .navbar .navbar-brand {
+  padding: 0 0 0 25px;
+}
+.main-navbar .navbar .navbar-nav .nav-item:first-child {
+  margin-right: 0;
+  margin-left: 15px;
+}
+.main-navbar .navbar .navbar-nav .nav-item:last-child {
+  margin-left: 0;
+  margin-right: 15px;
+}
+.main-navbar .navbar .navbar-nav .nav-item .dropdown-menu {
+  right: 0;
+  left: auto;
+  text-align: right;
+}
+.main-navbar .navbar .navbar-nav .nav-item .dropdown-menu li a::before {
+  right: 0;
+  left: auto;
+}
+.main-navbar .navbar .navbar-nav .nav-item .dropdown-menu li a:hover, .main-navbar .navbar .navbar-nav .nav-item .dropdown-menu li a:focus, .main-navbar .navbar .navbar-nav .nav-item .dropdown-menu li a.active {
+  padding-right: 18px;
+  padding-left: 0;
+}
+.main-navbar .navbar .navbar-nav .nav-item .dropdown-menu li a i {
+  left: 0;
+  right: auto;
+}
+.main-navbar .navbar .navbar-nav .nav-item .dropdown-menu li .dropdown-menu {
+  left: -250px;
+  right: auto;
+}
+.main-navbar .navbar .others-options {
+  margin-right: 25px;
+  margin-left: 0;
+}
+.main-navbar .navbar .others-options .option-item {
+  margin-left: 20px;
+  margin-right: 0;
+}
+.main-navbar .navbar .others-options .option-item:first-child {
+  margin-left: 20px;
+  margin-right: 0;
+}
+.main-navbar .navbar .others-options .option-item:last-child {
+  margin-left: 0;
+}
+.main-navbar .navbar .others-options .option-item .default-btn i {
+  margin-left: 10px;
+  margin-right: 0;
+}
+
+.navbar-style-three .main-navbar .navbar .others-options .option-item {
+  margin-left: 30px;
+  margin-right: 20px;
+}
+.navbar-style-three .main-navbar .navbar .others-options .option-item:last-child {
+  margin-left: 0;
+}
+.navbar-style-three .main-navbar .navbar .others-options .option-item::before {
+  left: -18px;
+  right: auto;
+}
+
+.search-overlay .search-overlay-form form .input-search {
+  padding: 0 25px 0 0;
+}
+.search-overlay .search-overlay-form form button {
+  left: 5px;
+  right: auto;
+}
+
+.single-features-card .features-shape {
+  left: -20px;
+  right: auto;
+}
+
+.about-image .about-info {
+  right: 20px;
+  left: auto;
+}
+.about-image .about-info .info-box {
+  padding-right: 75px;
+  padding-left: 0;
+}
+.about-image .about-info .info-box .icon {
+  right: 0;
+  left: auto;
+}
+.about-image .about-info .info-time li span {
+  float: left;
+}
+
+.appointment-form-inner-box .form-group label {
+  left: 15px;
+  right: auto;
+}
+
+.single-doctors-card .doctors-image .social {
+  padding-right: 0;
+}
+
+.before-after-list .list li {
+  padding-right: 28px;
+  padding-left: 0;
+}
+.before-after-list .list li i {
+  right: 0;
+  left: auto;
+}
+
+.single-funfact-card {
+  padding: 30px 112px 30px 20px;
+}
+.single-funfact-card .icon {
+  right: 30px;
+  left: auto;
+}
+.single-funfact-card h3 .sign-icon {
+  right: -10px;
+  left: auto;
+}
+
+.pricing-list-tabs .nav .nav-item {
+  margin-left: 20px;
+  margin-right: 0;
+}
+.pricing-list-tabs .nav .nav-item:last-child {
+  margin-left: 0;
+}
+.pricing-list-tabs .nav .nav-item .nav-link {
+  padding-right: 20px;
+  padding-left: 0;
+}
+.pricing-list-tabs .nav .nav-item .nav-link::before {
+  right: 2.1px;
+  left: auto;
+}
+.pricing-list-tabs .nav .nav-item .nav-link::after {
+  right: -2px;
+  left: auto;
+}
+
+.single-pricing-table .price span {
+  right: -5px;
+  left: auto;
+}
+.single-pricing-table .hover-shape {
+  left: -30px;
+  right: auto;
+}
+
+.single-blog-card .post-image .date {
+  left: 0;
+  right: auto;
+}
+.single-blog-card .post-content .entry-meta li {
+  margin-left: 32px;
+  margin-right: 0;
+}
+.single-blog-card .post-content .entry-meta li:last-child {
+  margin-left: 0;
+}
+.single-blog-card .post-content .entry-meta li::before {
+  left: -20px;
+  right: auto;
+}
+
+.single-footer-widget.ps-5 {
+  padding-right: 3rem !important;
+  padding-left: 0 !important;
+}
+.single-footer-widget.ps-3 {
+  padding-right: 1rem !important;
+  padding-left: 0 !important;
+}
+.single-footer-widget .footer-information li {
+  padding-right: 28px;
+  padding-left: 0;
+}
+.single-footer-widget .footer-information li i {
+  right: 0;
+  left: auto;
+}
+.single-footer-widget .quick-links {
+  padding-right: 0;
+}
+.single-footer-widget .quick-links li {
+  padding-right: 24px;
+  padding-left: 0;
+}
+.single-footer-widget .quick-links li::before {
+  right: 0;
+  left: auto;
+}
+.single-footer-widget .widget-newsletter-content .newsletter-form button {
+  left: 0;
+  right: auto;
+}
+.single-footer-widget .widget-newsletter-content .footer-widget-social li {
+  margin-left: 5px;
+  margin-right: 0;
+}
+.single-footer-widget .widget-newsletter-content .footer-widget-social li:last-child {
+  margin-left: 0;
+}
+
+.footer-shape-1 {
+  right: 0;
+  left: auto;
+}
+
+.go-top {
+  left: 20px;
+  right: auto;
+}
+
+.hero-slides-item .slides-overlay-color {
+  right: 0;
+  left: auto;
+}
+
+.single-features-box::before {
+  left: -12px;
+  right: auto;
+}
+
+.about-content.with-max-width {
+  margin-right: 70px;
+  margin-left: 0;
+}
+
+.about-image .about-info.with-align-right {
+  left: -30px;
+  right: auto;
+}
+
+.single-department-box .icon {
+  padding-right: 80px;
+  padding-left: 0;
+}
+.single-department-box .icon i {
+  right: 0;
+  left: auto;
+}
+
+.choose-us-content {
+  margin-right: auto;
+  margin-left: 0;
+}
+.choose-us-content .list li {
+  padding-right: 28px;
+  padding-left: 0;
+}
+.choose-us-content .list li i {
+  right: 0;
+  left: auto;
+}
+
+.main-banner-appointment form .form-group label {
+  left: 15px;
+  right: auto;
+}
+
+.main-banner-content .banner-list li {
+  margin-left: 30px;
+  margin-right: 0;
+}
+.main-banner-content .banner-list li:last-child {
+  margin-left: 0;
+}
+
+.about-image-wrap {
+  margin-right: 70px;
+  margin-left: 0;
+}
+.about-image-wrap .about-info {
+  right: -50px;
+  left: auto;
+}
+.about-image-wrap .about-info .info-box {
+  padding-right: 75px;
+  padding-left: 0;
+}
+.about-image-wrap .about-info .info-box .icon {
+  right: 0;
+  left: auto;
+}
+.about-image-wrap .about-info .info-time li span {
+  float: left;
+}
+
+.single-gallery-item .icon {
+  left: 25px;
+  right: auto;
+}
+
+.faq-area .container-fluid {
+  padding-right: 0;
+}
+.faq-area.bg-ffffff .faq-accordion {
+  padding-right: 0;
+}
+
+.faq-accordion {
+  padding-right: 35px;
+  padding-left: 0;
+}
+.faq-accordion .accordion-item .accordion-button {
+  padding: 0px 0 0px 30px;
+}
+.faq-accordion .accordion-item .accordion-button::before {
+  left: 0;
+  right: auto;
+}
+
+.page-banner-content ul {
+  padding-right: 0;
+}
+.page-banner-content ul li {
+  margin-right: 25px;
+  margin-left: 0;
+}
+.page-banner-content ul li:first-child {
+  margin-right: 0;
+}
+.page-banner-content ul li::before {
+  right: -15px;
+  left: auto;
+}
+
+.doctor-details-desc {
+  margin-right: 20px;
+  margin-left: 0;
+}
+.doctor-details-desc .introduction-content .list li {
+  padding-right: 28px;
+  padding-left: 0;
+}
+.doctor-details-desc .introduction-content .list li i {
+  right: 0;
+  left: auto;
+}
+.doctor-details-desc .skills-content .skills-list {
+  padding-right: 0;
+}
+
+.appointment-form .form-group .icon {
+  left: 20px;
+  right: auto;
+}
+.appointment-form .form-cookies-consent [type=checkbox]:checked + label, .appointment-form .form-cookies-consent [type=checkbox]:not(:checked) + label {
+  padding-right: 28px;
+  padding-left: 0;
+}
+.appointment-form .form-cookies-consent [type=checkbox]:checked + label:before, .appointment-form .form-cookies-consent [type=checkbox]:not(:checked) + label:before {
+  right: 0;
+  left: auto;
+}
+.appointment-form .form-cookies-consent [type=checkbox]:checked + label:after, .appointment-form .form-cookies-consent [type=checkbox]:not(:checked) + label:after {
+  right: 5px;
+  left: auto;
+}
+.appointment-form .form-cookies-consent p {
+  margin-left: 25px;
+  margin-right: 0;
+}
+.appointment-form .form-cookies-consent p:last-child {
+  margin-left: 0;
+}
+
+.emergency-services-box h3 i {
+  margin-left: 5px;
+  margin-right: 0;
+}
+
+.contact-support {
+  margin-right: 20px;
+  margin-left: 0;
+}
+.contact-support .information li {
+  padding-right: 28px;
+  padding-left: 0;
+}
+.contact-support .information li i {
+  right: 0;
+  left: auto;
+}
+.contact-support .social li {
+  margin-left: 10px;
+  margin-right: 0;
+}
+.contact-support .social li:last-child {
+  margin-left: 0;
+}
+
+.contact-form-wrap h3 {
+  font-size: 30px;
+  margin-bottom: 30px;
+}
+.contact-form-wrap #contactForm .form-cookies-consent [type=checkbox]:checked + label, .contact-form-wrap #contactForm .form-cookies-consent [type=checkbox]:not(:checked) + label {
+  padding-right: 28px;
+  padding-left: 0;
+}
+.contact-form-wrap #contactForm .form-cookies-consent [type=checkbox]:checked + label:before, .contact-form-wrap #contactForm .form-cookies-consent [type=checkbox]:not(:checked) + label:before {
+  right: 0;
+  left: auto;
+}
+.contact-form-wrap #contactForm .form-cookies-consent [type=checkbox]:checked + label:after, .contact-form-wrap #contactForm .form-cookies-consent [type=checkbox]:not(:checked) + label:after {
+  right: 5px;
+  left: auto;
+}
+
+.find-doctor-box .default-btn i {
+  margin-right: 0;
+  margin-left: 10px;
+}
+
+.find-doctor-form .form-group .icon {
+  left: 20px;
+  right: auto;
+}
+
+.mebid-grid-sorting .ordering .selectize-input:after {
+  left: 20px !important;
+  right: auto !important;
+}
+
+.single-shop-card .shop-image .new {
+  right: 20px;
+  left: auto;
+}
+.single-shop-card .shop-image .sale {
+  right: 20px;
+  left: auto;
+}
+
+.cart-totals ul {
+  padding-right: 0;
+}
+.cart-totals ul li span {
+  float: left;
+}
+
+.cart-buttons .shopping-coupon-code button {
+  left: 0;
+  right: auto;
+}
+
+.payment-box .payment-method p [type=radio]:checked + label, .payment-box .payment-method p [type=radio]:not(:checked) + label {
+  padding-right: 28px;
+  padding-left: 0;
+}
+.payment-box .payment-method p [type=radio]:checked + label::before, .payment-box .payment-method p [type=radio]:not(:checked) + label::before {
+  right: 0;
+  left: auto;
+}
+.payment-box .payment-method p [type=radio]:checked + label::after, .payment-box .payment-method p [type=radio]:not(:checked) + label::after {
+  right: 3px;
+  left: auto;
+}
+.payment-box .check-me-wrap [type=checkbox]:checked + label, .payment-box .check-me-wrap [type=checkbox]:not(:checked) + label {
+  padding-right: 28px;
+  padding-left: 0;
+}
+.payment-box .check-me-wrap [type=checkbox]:checked + label:before, .payment-box .check-me-wrap [type=checkbox]:not(:checked) + label:before {
+  right: 0;
+  left: auto;
+}
+.payment-box .check-me-wrap [type=checkbox]:checked + label:after, .payment-box .check-me-wrap [type=checkbox]:not(:checked) + label:after {
+  right: 5px;
+  left: auto;
+}
+
+.form-check {
+  padding-right: 1.5em;
+  padding-left: 0;
+}
+.form-check .form-check-input {
+  float: right;
+  margin-right: -1.5em;
+  margin-left: 0;
+}
+
+.login-form form .lost-your-password-wrap {
+  text-align: left;
+}
+.login-form form .remember-me-wrap [type=checkbox]:checked + label, .login-form form .remember-me-wrap [type=checkbox]:not(:checked) + label {
+  padding-right: 28px;
+  padding-left: 0;
+}
+.login-form form .remember-me-wrap [type=checkbox]:checked + label:before, .login-form form .remember-me-wrap [type=checkbox]:not(:checked) + label:before {
+  right: 0;
+  left: auto;
+}
+.login-form form .remember-me-wrap [type=checkbox]:checked + label:after, .login-form form .remember-me-wrap [type=checkbox]:not(:checked) + label:after {
+  right: 5px;
+  left: auto;
+}
+
+.register-form form .lost-your-password-wrap {
+  text-align: left;
+}
+.register-form form .remember-me-wrap [type=checkbox]:checked + label, .register-form form .remember-me-wrap [type=checkbox]:not(:checked) + label {
+  padding-right: 28px;
+  padding-left: 0;
+}
+.register-form form .remember-me-wrap [type=checkbox]:checked + label:before, .register-form form .remember-me-wrap [type=checkbox]:not(:checked) + label:before {
+  right: 0;
+  left: auto;
+}
+.register-form form .remember-me-wrap [type=checkbox]:checked + label:after, .register-form form .remember-me-wrap [type=checkbox]:not(:checked) + label:after {
+  right: 5px;
+  left: auto;
+}
+
+.products-details-desc {
+  margin-right: 30px;
+  margin-left: 0;
+}
+.products-details-desc .products-add-to-cart .default-btn {
+  margin-right: 10px;
+  margin-left: 0;
+}
+.products-details-desc .products-share li {
+  margin-left: 10px;
+  margin-right: 0;
+}
+.products-details-desc .products-share li:last-child {
+  margin-right: 0;
+}
+
+.products-details-tabs .nav .nav-item {
+  margin-left: 30px;
+  margin-right: 0;
+}
+.products-details-tabs .nav .nav-item:last-child {
+  margin-left: 0;
+}
+.products-details-tabs .nav .nav-item .nav-link::before {
+  right: 0;
+  left: auto;
+}
+.products-details-tabs .tab-content .tab-pane .products-reviews .right {
+  text-align: left;
+}
+.products-details-tabs .tab-content .tab-pane .products-review-comments .user-review {
+  padding: 20px 110px 20px 0;
+}
+.products-details-tabs .tab-content .tab-pane .products-review-comments .user-review img {
+  right: 0;
+  left: auto;
+}
+.products-details-tabs .tab-content .tab-pane .products-review-comments .user-review .review-rating span {
+  margin-right: 5px;
+  margin-left: 0;
+}
+.products-details-tabs .tab-content .tab-pane .review-form-wrapper form .comment-form-cookies-consent {
+  text-align: right;
+}
+.products-details-tabs .tab-content .tab-pane .review-form-wrapper form .comment-form-cookies-consent [type=checkbox]:checked + label, .products-details-tabs .tab-content .tab-pane .review-form-wrapper form .comment-form-cookies-consent [type=checkbox]:not(:checked) + label {
+  padding-right: 28px;
+  padding-left: 0;
+}
+.products-details-tabs .tab-content .tab-pane .review-form-wrapper form .comment-form-cookies-consent [type=checkbox]:checked + label:before, .products-details-tabs .tab-content .tab-pane .review-form-wrapper form .comment-form-cookies-consent [type=checkbox]:not(:checked) + label:before {
+  right: 0;
+  left: auto;
+}
+.products-details-tabs .tab-content .tab-pane .review-form-wrapper form .comment-form-cookies-consent [type=checkbox]:checked + label:after, .products-details-tabs .tab-content .tab-pane .review-form-wrapper form .comment-form-cookies-consent [type=checkbox]:not(:checked) + label:after {
+  right: 5px;
+  left: auto;
+}
+
+.widget-area {
+  margin-right: 15px;
+  margin-left: 0;
+}
+.widget-area .widget_search form button {
+  left: 20px;
+  right: auto;
+}
+.widget-area .widget_categories .categories-list li {
+  padding-right: 20px;
+  padding-left: 0;
+}
+.widget-area .widget_categories .categories-list li::before {
+  right: 0;
+  left: auto;
+}
+.widget-area .widget_mebid_posts_thumb .item .thumb {
+  float: right;
+  margin-left: 15px;
+  margin-right: 0;
+}
+
+.blog-details-desc .article-content .article-image .date {
+  left: 0;
+  right: auto;
+}
+.blog-details-desc .article-footer .article-tags ul li {
+  margin-left: 5px;
+  margin-right: 0;
+}
+.blog-details-desc .article-footer .article-tags ul li:last-child {
+  margin-left: 0;
+}
+.blog-details-desc .article-footer .article-share ul li {
+  margin-left: 10px;
+  margin-right: 0;
+}
+.blog-details-desc .article-footer .article-share ul li:last-child {
+  margin-left: 0;
+}
+.blog-details-desc .article-navigation .next-link-wrapper a span {
+  margin-left: 10px;
+  margin-right: 0;
+}
+.blog-details-desc .article-navigation .prev-link-wrapper a span {
+  margin-right: 10px;
+  margin-left: 0;
+}
+.blog-details-desc .article-comments .comments-list {
+  padding-right: 105px;
+  padding-left: 0;
+}
+.blog-details-desc .article-comments .comments-list img {
+  right: 0;
+  left: auto;
+}
+.blog-details-desc .article-comments .comments-list .reply-btn {
+  left: 0;
+  right: auto;
+}
+.blog-details-desc .article-leave-comment form .comment-form-cookies-consent {
+  float: right;
+  padding-right: 25px;
+  padding-left: 0;
+}
+.blog-details-desc .article-leave-comment form .comment-form-cookies-consent input {
+  right: 0;
+  left: auto;
+}
+
+.department-conditions-list li {
+  padding-right: 20px;
+  padding-left: 0;
+}
+.department-conditions-list li::before {
+  right: 0;
+  left: auto;
+}
+
+.department-details-doctor-box .default-btn i {
+  margin-right: 0;
+  margin-left: 10px;
+}
+
+.doctor-calendar-table table tbody tr td:last-child {
+  border-left: none;
+}
+
+.buy-now-btn {
+  left: 30px;
+  right: auto;
+}
+
+.switch-box {
+  left: 95px;
+  right: auto;
+}
+
+/** Responsive Area
+==============================**/
+@media only screen and (max-width: 767px) {
+  .mean-container a.meanmenu-reveal {
+    left: 0 !important;
+    right: auto !important;
+  }
+  .mean-container .mean-nav ul li a {
+    text-align: right;
+  }
+  .mean-container .mean-nav ul li a.mean-expand {
+    width: 90%;
+    text-align: left;
+    left: 0;
+    right: auto;
+  }
+  .others-option-for-responsive .container .container {
+    left: 10px;
+    right: auto;
+  }
+  .others-option-for-responsive .dot-menu {
+    left: 52px;
+    right: auto;
+  }
+  .others-option-for-responsive .option-inner .others-options .option-item .default-btn i {
+    margin-left: 10px;
+    margin-right: 0;
+  }
+  .about-image .about-info {
+    right: 0;
+  }
+  .about-image .about-info.with-align-right {
+    left: 0;
+  }
+  .about-content.with-max-width {
+    margin-right: 0;
+  }
+  .single-funfact-card {
+    padding: 20px;
+  }
+  .single-funfact-card .icon {
+    right: 0;
+  }
+  .single-funfact-card h3 .sign-icon {
+    right: -2px;
+  }
+  .single-footer-widget.ps-5 {
+    padding-right: 0 !important;
+  }
+  .single-footer-widget.ps-3 {
+    padding-right: 0 !important;
+  }
+  .single-department-box .icon {
+    padding-right: 0;
+  }
+  .about-image-wrap {
+    margin-right: 0;
+  }
+  .about-image-wrap .about-info {
+    right: 0;
+  }
+  .faq-accordion {
+    padding-right: 0;
+  }
+  .faq-area .container-fluid {
+    padding-right: var(--bs-gutter-x, 0.75rem);
+  }
+  .doctor-details-desc {
+    margin-right: 0;
+  }
+  .products-details-desc {
+    margin-right: 0;
+  }
+  .products-details-tabs .tab-content .tab-pane .products-review-comments .user-review {
+    padding: 20px 0 20px 0;
+  }
+  .widget-area {
+    margin-right: 0;
+  }
+  .blog-details-desc .article-comments .comments-list {
+    padding-right: 0;
+  }
+}
+@media only screen and (max-width: 991px) and (min-width: 768px) {
+  .mean-container a.meanmenu-reveal {
+    left: 0 !important;
+    right: auto !important;
+  }
+  .mean-container .mean-nav ul li a {
+    text-align: right;
+  }
+  .mean-container .mean-nav ul li a.mean-expand {
+    width: 90%;
+    text-align: left;
+    left: 20px;
+    right: auto;
+  }
+  .others-option-for-responsive .container .container {
+    left: 10px;
+    right: auto;
+  }
+  .others-option-for-responsive .dot-menu {
+    left: 52px;
+    right: auto;
+  }
+  .others-option-for-responsive .option-inner .others-options .option-item .default-btn i {
+    margin-left: 10px;
+    margin-right: 0;
+  }
+  .single-footer-widget.ps-5 {
+    padding-right: 0 !important;
+  }
+  .single-footer-widget.ps-3 {
+    padding-right: 0 !important;
+  }
+  .single-funfact-card h3 .sign-icon {
+    right: -2px;
+  }
+  .about-image .about-info.with-align-right {
+    left: 0;
+  }
+  .about-content.with-max-width {
+    margin-right: 0;
+  }
+  .single-department-box .icon {
+    padding-right: 0;
+  }
+  .about-image-wrap {
+    margin-right: 0;
+  }
+  .about-image-wrap .about-info {
+    right: 0;
+  }
+  .faq-accordion {
+    padding-right: 0;
+  }
+  .faq-area .container-fluid {
+    padding-right: var(--bs-gutter-x, 0.75rem);
+  }
+  .doctor-details-desc {
+    margin-right: 0;
+  }
+  .products-details-desc {
+    margin-right: 0;
+  }
+  .widget-area {
+    margin-right: 0;
+  }
+}
+@media only screen and (max-width: 1199px) and (min-width: 992px) {
+  .topbar-list li {
+    margin-left: 20px;
+  }
+  .topbar-list li::before {
+    left: -12px;
+  }
+  .mean-container a.meanmenu-reveal {
+    left: 0 !important;
+    right: auto !important;
+  }
+  .mean-container .mean-nav ul li a {
+    text-align: right;
+  }
+  .mean-container .mean-nav ul li a.mean-expand {
+    width: 90%;
+    text-align: left;
+    left: 20px;
+    right: auto;
+  }
+  .others-option-for-responsive .container .container {
+    left: 10px;
+    right: auto;
+  }
+  .others-option-for-responsive .dot-menu {
+    left: 52px;
+    right: auto;
+  }
+  .others-option-for-responsive .option-inner .others-options .option-item .default-btn i {
+    margin-left: 10px;
+    margin-right: 0;
+  }
+  .single-footer-widget.ps-5 {
+    padding-right: 0 !important;
+  }
+  .single-footer-widget.ps-3 {
+    padding-right: 0 !important;
+  }
+  .single-funfact-card {
+    padding: 30px 70px 30px 15px;
+  }
+  .single-funfact-card .icon {
+    right: 15px;
+  }
+  .single-funfact-card h3 .sign-icon {
+    right: -5px;
+  }
+  .single-features-box::before {
+    left: -2px;
+  }
+  .about-content.with-max-width {
+    margin-right: 15px;
+  }
+  .about-image .about-info.with-align-right {
+    left: 0;
+  }
+  .single-department-box .icon {
+    padding-right: 0;
+  }
+  .faq-area .container-fluid {
+    padding-right: var(--bs-gutter-x, 0.75rem);
+  }
+  .doctors-details-information {
+    margin-right: 0;
+  }
+}
+@media only screen and (min-width: 1200px) and (max-width: 1399px) {
+  .single-funfact-card {
+    padding: 30px 70px 30px 15px;
+  }
+  .single-funfact-card .icon {
+    right: 15px;
+  }
+  .single-funfact-card h3 .sign-icon {
+    right: -5px;
+  }
+}/*# sourceMappingURL=rtl.css.map */
